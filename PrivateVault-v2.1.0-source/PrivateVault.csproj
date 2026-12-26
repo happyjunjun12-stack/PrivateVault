@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationDefaultFont>Segoe UI, 9pt</ApplicationDefaultFont>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <AssemblyName>PrivateVault</AssemblyName>
+    <Version>2.1.0</Version>
+  </PropertyGroup>
+  <PropertyGroup Condition="Exists('Branding/privatevault.ico')">
+    <ApplicationIcon>Branding/privatevault.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup Condition="Exists('Branding/privatevault.ico')">
+    <EmbeddedResource Include="Branding/privatevault.ico" LogicalName="PrivateVault.Brand.ico" />
+  </ItemGroup>
+</Project>
+
